@@ -1,0 +1,30 @@
+{
+ "VM-App.apk": {
+  "sha256": "b069a433b05d52026561b34dac20598a0621feb2c0f77e048b4d45c89900b3d6",
+  "size": 108016
+ },
+ "og-image.jpg": {
+  "sha256": "8bfeadf7fe642550b55fa3871b3cf4d31552d7aa701f48f78a43e2b2fd453693",
+  "size": 68746
+ },
+ "assets/icon1.webp": {
+  "sha256": "5bf177b71c4067e867597c3f2eea18180df583ff06ce56e84ef546edde73c873",
+  "size": 4196
+ },
+ "assets/font1.woff2": {
+  "sha256": "e94cb76c85bc89cbc11d6d25c874b484e933cdd920e1ddf26e2ee61b44dbf30e",
+  "size": 71836
+ },
+ "assets/font2.woff2": {
+  "sha256": "15fc52b9326f7eaf7585cb41ca43188904397a9de91d80cc16574121d8ed2778",
+  "size": 73816
+ },
+ "assets/font3.woff2": {
+  "sha256": "023248bd6311add1bac7d7658063475d64ad1482cbd6fb7c3b504120eb21197b",
+  "size": 45048
+ },
+ "assets/font4.woff2": {
+  "sha256": "724b3bee901962f904f4621f257b77f3ebd306a6fb255d106fa5d299119c22fb",
+  "size": 25900
+ }
+}
